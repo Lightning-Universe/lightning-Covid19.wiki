@@ -15,7 +15,7 @@ The `DenseNet` model is taken from [torchxrayvision library](https://github.com/
 
 ### Experiment setup
 
-- Single node, SGD, GPU, single node, training time 12min on 4 CPU workers
+- Single node, SGD, CPU, single node, training time 12min on 4 CPU workers
 - Metrics: `val_loss`, `accuracy`
 - Results: `val_acc` and `val_loss` highly unstable -- too small data
   - The model starts over fitting somewhere after 13th epoch.
